@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shadowshift/core/constants.dart';
 import 'package:shadowshift/domain/game/enums.dart';
@@ -102,7 +102,7 @@ class _ChallengeCard extends StatelessWidget {
               ],
             ),
           ),
-          const Icon(Icons.bolt, size: 14, color: AppColors.gold),
+          const Icon(Icons.paid, size: 14, color: AppColors.gold),
           Text(
             '${challenge.rewardCoins}',
             style: const TextStyle(color: AppColors.gold, fontSize: 12),
